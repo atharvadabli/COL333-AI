@@ -1,0 +1,25 @@
+Atharv Dabli - 2020CS10328
+Chetan Gaikwad - 2020CS
+
+For Playing with the Random agent :
+
+We have implemented an expectimax algorithm. Here, let us say that we are given a state,
+Then we find its valid actions. For each valid action, we will find the its expected value according to random agent
+that is, it randomly selects a move. Now when we would be deciding out move, we would decide according to the
+maximum of the expectation of all child state. We go to 3-5 depths or more according to the time alloted.
+
+Utility Function :
+
+For the leaf of this tree, since we cannot go down to the gave over leaf, we develop a utility / evaluation function,
+that tells how good the frontiers are in our favour. It is basically the difference between our points and opponents points.
+We also experimented with adding some coins (red and yellow) on the board and then calculating the utility of the node.
+Also, we have used same utility function for both expectimax and minimax.
+
+For Minimax Part :
+
+Here, we have assumed that opponent is a good enough player. Since we want to develop a more general kind of 
+ai, that plays with not only the best, but some of the good players. Hence, we have taken average of best K moves according to 
+the opponent. We experimented with K, and found it to be good around 3. So we found at max 3 moves out of all valid moves for opponent.
+Found its average and associated this average / expected value with its parent. We now decide our move where our chances of winning / 
+having better score is maximum. But since there can be a time when we keep popping and our opponent adds his coin there only. To handle such times, 
+we find best 2 moves and randomly move one of them.
